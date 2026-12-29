@@ -1,0 +1,24 @@
+name: MIUSIK
+options:
+  deploymentTarget:
+    iOS: "27.0"
+targets:
+  MIUSIK:
+    type: application
+    platform: iOS
+    sources:
+      - MIUSIK
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.miusik.personal
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: MIUSIK
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+schemes:
+  MIUSIK:
+    build:
+      targets:
+        MIUSIK: all
